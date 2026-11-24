@@ -1373,32 +1373,33 @@
       }
     },
     {
-      "id": "99",
-      "title": "React & Next.js Developer",
+      "title": "klmlk",
       "type": "Full-Time",
-      "description": "We are looking for a skilled React & Next.js Developer to help us build scalable, customer-facing web solutions in Philadelphia, PA. Strong proficiency in React hooks, state management, and REST/GraphQL APIs is highly desirable.",
-      "location": "Philadelphia, PA",
-      "salary": "$90K - $100K",
+      "location": "ñklkl",
+      "description": "kllm",
+      "salary": "Under $50K",
       "company": {
-        "name": "Apex Digital",
-        "description": "Apex Digital is a leading technology company focused on building high-performance SaaS applications and user interfaces. We pride ourselves on delivering high-quality products and services to our clients while fostering a collaborative and innovative work environment.",
-        "contactEmail": "careers@apexdigital.dev",
-        "contactPhone": "617-555-6764"
-      }
+        "name": "ñlkñlk",
+        "description": "lñkñlk",
+        "contactEmail": "sdad@sdas",
+        "contactPhone": "e2313"
+      },
+      "id": "78RA9Nnkki8"
     },
     {
-      "id": "100",
-      "title": "Frontend Systems Engineer",
+      "id": "3aBZsX54jts",
+      "title": "EDITADO",
       "type": "Full-Time",
-      "description": "Join our engineering team as a Frontend Systems Engineer in San Francisco, CA. We are looking for a motivated developer with a passion for crafting responsive, accessible, and high-performance user interfaces.",
-      "location": "San Francisco, CA",
-      "salary": "$70K - $80K",
+      "location": "ñklñkl",
+      "description": "klkñlk",
+      "salary": "Under $50K",
       "company": {
-        "name": "Veneer Solutions",
-        "description": "Veneer Solutions is a leading technology company specializing in digital design and creative web development. We pride ourselves on delivering high-quality products and services to our clients while fostering a collaborative and innovative work environment.",
-        "contactEmail": "careers@veneersolutions.io",
-        "contactPhone": "617-555-2958"
+        "name": "lkñlk",
+        "description": "kñlk",
+        "contactEmail": "lklk@lk",
+        "contactPhone": "21321"
       }
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
